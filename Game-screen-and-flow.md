@@ -1,2 +1,2 @@
 The image given below shows the main screen of the game. It is the screen that appears when the game is booted up.
-![](C:\Users\miaaz\OneDrive\Desktop\Capture)
+![](https://camo.githubusercontent.com/05ba564d0391f54deb11b7bfb8f4355752a8aea5/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f69643d314350545f59614676694b544e4b6b464c5447523755374d2d3568516959727353)
