@@ -1,1 +1,2 @@
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiFlYOh2__kAhWHK48KHcAxAHsQjRx6BAgBEAQ&url=https%3A%2F%2Fgithub.com%2Fcamfush%2FBattleship%2Fwiki%2FGame-Screens&psig=AOvVaw1x1AUyruR6BURGP19nfwup&ust=1570179139189466)
+The image given below shows the main screen of the game. It is the screen that appears when the game is booted up.
+![](C:\Users\miaaz\OneDrive\Desktop\Capture)
