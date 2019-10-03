@@ -4,7 +4,7 @@ Battleship is a board game where two players participate in the game in an attem
 
 The game starts with each player placing down their ships on their own grid. Each player starts off with
 
-	* Carrier - five squares
+*       Carrier - five squares
 * 	Battleship - four squares
 * 	Cruiser - three squares
 * 	Submarine - three squares
@@ -12,7 +12,7 @@ The game starts with each player placing down their ships on their own grid. Eac
 
 Ships can be placed anywhere on the board as long as they:
 
-	* Don't Overlap
+*       Don't Overlap
 * 	Don't Extend past the border of the grid
 * 	Opponent player doesn’t know where the ships are placed.
 
