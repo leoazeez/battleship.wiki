@@ -12,11 +12,11 @@ The above shows the ships that are present in the game. There are a total five t
 </p>
 
 ## Sounds
-<p>
+
 [Background Music](https://www.freesoundeffects.com/free-track/basic-rock-fillintocra-1-a6-426750/)
-<p>
+
 [Gameplay Background Music](https://www.freesoundeffects.com/track/surf-gulls-shiphorn-623/)
-<p>
+
 [Win sound track](https://www.freesoundeffects.com/free-track/applause3-426808/)
-<p>
+
 [Loose sound Track](https://www.freesoundeffects.com/track/video-game--game-over-3--85499/)
