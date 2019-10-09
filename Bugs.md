@@ -20,4 +20,15 @@
 * Line 68 inside SearchCoords() add function to check if grid was already hit.
 * line 83 the code tests only if ship was attacked while it should check if ship was found.
 * line 41, fix Exception message.
+### ALPlayer
+* Line 59 there is a = sign in function.
+### Player.vb
+* line 100 should be followed by a Else "Return _Ships.Item(name)" followed by an EndIf.
+### Ship.vb
+* Name function isn't complete
+### ShipName.vb
+* Ships names are incorrect.
+* Change ship name.
+### Title.vb
+* Constructor name is wrong it should be the same as the file.
 
