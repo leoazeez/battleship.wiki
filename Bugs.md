@@ -11,4 +11,13 @@
 * Private Sub NewTransparentColourimage on line 224 has no values added like the rest therefore it does nothing.
 ### MenuController.vb
 * Line 117, 127, and 140 should not be commented since that executes the part of the code to clear the screen to white.
+* Summary on line 59 should indicate about setup menu not main menu.
+### UtilityFunctions.vb
+* line 69 DrawCustomField() has one less parameter.
+* line 101,121, has been commented when it is the part of code.
+* Add True after False to make it a large field.
+### AlMediumPlayer.vb
+* Line 68 inside SearchCoords() add function to check if grid was already hit.
+* line 83 the code tests only if ship was attacked while it should check if ship was found.
+* line 41, fix Exception message.
 
