@@ -5,4 +5,4 @@ Coding standards are a set of guidelines, best practices, programming styles and
 3.Use predefined type names when declaring a variable.
 4.Use names that best defines the function its used for.
 5.Use vertical curly brackets for each method.
-6.Use indentation for methods that gives the program a clean look.
+6.Use indentation for methods that gives the program a clean look.   
