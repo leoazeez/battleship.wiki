@@ -1,4 +1,4 @@
-I took screenshots of commented code which may or may not be what I was supposed to do.
+
 ![](https://i.imgur.com/6mJExir.png)
 ![](https://i.imgur.com/RyBJGBL.png)
 ![](https://i.imgur.com/5Y426XC.png)
