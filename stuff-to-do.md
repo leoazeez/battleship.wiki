@@ -8,5 +8,5 @@ I took screenshots of commented code which may or may not be what I was supposed
 
 Features that could be added:
 
-It would be nice to be able to change the background colours in game maybe - Ifaaz'
-Looking for the 1 square ship is really annoying, especially at the end. Makes the game drag on way too long.
+* It would be nice to be able to change the background colours in game maybe - Ifaaz'
+* Looking for the 1 square ship is really annoying, especially at the end. Makes the game drag on way too long.
