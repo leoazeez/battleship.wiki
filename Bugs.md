@@ -1,0 +1,7 @@
+###  DeploymentController.vb
+* Line 118,119,122,123,133,134,135,138,139,146,147 have been commented while they are an essential part of the code drawing screen grid.
+### GameController.vb
+* SwinGame.RefreshScreen() should be followed by line 119 and 129.
+* Line 79 Case statement is missing the AIEasyPlayer which is overwritten by AIHardPlayer it should be swapped with AIEasyPlayer as default.
+* Line 84 and 96 have been commented while it is a part of the code.
+* Line 53 comment should be "current state will be quitting. If player exists main menu then the game is over"
