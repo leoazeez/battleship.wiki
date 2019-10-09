@@ -9,3 +9,6 @@
 *  SwinGame.RefreshScreen() should be followed by line 172.
 * Line 185 and 192 commented but are a part of code.
 * Private Sub NewTransparentColourimage on line 224 has no values added like the rest therefore it does nothing.
+### MenuController.vb
+* Line 117, 127, and 140 should not be commented since that executes the part of the code to clear the screen to white.
+
