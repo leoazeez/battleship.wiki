@@ -4,4 +4,8 @@
 * SwinGame.RefreshScreen() should be followed by line 119 and 129.
 * Line 79 Case statement is missing the AIEasyPlayer which is overwritten by AIHardPlayer it should be swapped with AIEasyPlayer as default.
 * Line 84 and 96 have been commented while it is a part of the code.
-* Line 53 comment should be "current state will be quitting. If player exists main menu then the game is over"
+* Line 53 comment should be "current state will be quitting. If player exists main menu then the game is over".
+### GameResources.vb
+*  SwinGame.RefreshScreen() should be followed by line 172.
+* Line 185 and 192 commented but are a part of code.
+* Private Sub NewTransparentColourimage on line 224 has no values added like the rest therefore it does nothing.
