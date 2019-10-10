@@ -393,187 +393,187 @@ Public Enum ResultOfAttack
 * ShotAlready: That location was already shot.
 * GameOver: The player killed all of the opponents ships
 
-SeaGrid.VB
+**SeaGrid.VB**
 
 * The SeaGrid is the grid upon which the ships are deployed.
 * The grid is viewable via the ISeaGrid interface as a read only grid. This can be used in conjuncture with the SeaGridAdapter to mask the position of the ships.
 
 Public ReadOnly Property Width
 
-The width of the sea grid.
-Value: the width of the sea grid.
-Returns the width of the sea grid.
+* The width of the sea grid.
+* Value: the width of the sea grid.
+* Returns the width of the sea grid.
 
 Public ReadOnly Property Height
 
-The height of the sea grid
-Value: the height of the sea grid
-Returns the height of the sea grid
+* The height of the sea grid
+* Value: the height of the sea grid
+* Returns the height of the sea grid
 
 Public ReadOnly Property ShipsKilled
 
-ShipsKilled returns the number of ships killed
+* ShipsKilled returns the number of ships killed
 
 Public ReadOnly Property Item
 
-Show the tile view
-X: x coordinate of the tile
-Y: y coordinate of the tile
+* Show the tile view
+* X: x coordinate of the tile
+* Y: y coordinate of the tile
 
 Public ReadOnly Property AllDeployed
 
-AllDeployed checks if all the ships are deployed
+* AllDeployed checks if all the ships are deployed
 
 Public Sub New
 
-SeaGrid constructor, a seagrid has a number of tiles stored in an array
+* SeaGrid constructor, a seagrid has a number of tiles stored in an array
 
 Public Sub MoveShip
 
-MoveShips allows for ships to be placed on the seagrid
-Row: the row selected
-Col: the column selected
-Ship: the ship selected
-Direction: the direction the ship is going
+* MoveShips allows for ships to be placed on the seagrid
+* Row: the row selected
+* Col: the column selected
+* Ship: the ship selected
+* Direction: the direction the ship is going
 
 Public Sub AddShip
 
-AddShip add a ship to the SeaGrid
-Row: row coordinate
-Col: column coordinate
-Direction: the direction of the ship
-NewShip: the ship
+* AddShip add a ship to the SeaGrid
+* Row: row coordinate
+* Col: column coordinate
+* Direction: the direction of the ship
+* NewShip: the ship
 
 Public Function HitTile
 
-HitTile hits a tile at a row/col, and whatever tile has been hit, a result will be displayed.
-Row: the row at which is being shot
-Col: the column at which is being shot
-Returns an attackresult (hit, miss, sunk, shotalready)
+* HitTile hits a tile at a row/col, and whatever tile has been hit, a result will be displayed.
+* Row: the row at which is being shot
+* Col: the column at which is being shot
+* Returns an attackresult (hit, miss, sunk, shotalready)
 
-SeaGridAdapter.VB
+**SeaGridAdapter.VB**
 
-The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+* The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
 
 Public Sub New
 
-Create the SeaGridAdapter, with the grid, and it will allow it to be changed
-Grid: the grid that needs to be adapted
+* Create the SeaGridAdapter, with the grid, and it will allow it to be changed
+* Grid: the grid that needs to be adapted
 
 Private Sub MyGrid_Changed
 
-MyGrid_Changed causes the grid to be redrawn by raising a changed event
-Sender: the object that caused the change
-E: what needs to be redrawn
+* MyGrid_Changed causes the grid to be redrawn by raising a changed event
+* Sender: the object that caused the change
+* E: what needs to be redrawn
 
 Ship.VB
 
-A Ship has all the details about itself. For example the shipname, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
-Deployment information is supplied to allow ships to be drawn.
+* A Ship has all the details about itself. For example the shipname, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
+* Deployment information is supplied to allow ships to be drawn.
 
 Public ReadOnly Property Name
 
-The type of ship
-Value: the type of ship
-Returns the type of ship
+* The type of ship
+* Value: the type of ship
+* Returns the type of ship
 
 Public ReadOnly Property Size
 
-The number of cells that this ship occupies.
-Value: the number of cells that this ship occupies.
-Returns the number of cells that this ship occupies.
+* The number of cells that this ship occupies.
+* Value: the number of cells that this ship occupies.
+* Returns the number of cells that this ship occupies.
 
 Public ReadOnly Property Hits
 
-The number of hits that the ship has taken.
-Value: the number of hits that the ship has taken.
-Returns the number of hits that the ship has taken.
-When this equals Size the ship is sunk
+* The number of hits that the ship has taken.
+* Value: the number of hits that the ship has taken.
+* Returns the number of hits that the ship has taken.
+* When this equals Size the ship is sunk
 
 Public ReadOnly Property Row
 
-The row location of the ship
-The topmost location of the ship
-Returns the row location of the ship
+* The row location of the ship
+* The topmost location of the ship
+* Returns the row location of the ship
 
 Public Sub AddTile
 
-Add tile adds the ship tile
-Tile: one of the tiles the ship is on
+* Add tile adds the ship tile
+* Tile: one of the tiles the ship is on
 
 Public Sub Remove
 
-Remove clears the tile back to a sea tile
+* Remove clears the tile back to a sea tile
 
 Public ReadOnly Property IsDeployed
 
-IsDeployed returns if the ships is deployed, if its deplyed it has more than 0 tiles
+* IsDeployed returns if the ships is deployed, if its deplyed it has more than 0 tiles
 
 Friend Sub Deployed
 
-Record that the ship is now deployed.
-Direction
-Row
-Col
+* Record that the ship is now deployed.
+* Direction
+* Row
+* Col
 
-ShipName.VB
+**ShipName.VB**
 
-The names of all of the ships in the game
+* The names of all of the ships in the game
 
-Tile.VB
+**Tile.VB**
 
-Tile knows its location on the grid, if it is a ship and if it has been shot before
+* Tile knows its location on the grid, if it is a ship and if it has been shot before
 
 Public Property Shot
 
-Has the tile been shot?
-Value: indicate if the tile has been shot
-Returns true if the tile was shot
+* Has the tile been shot?
+* Value: indicate if the tile has been shot
+* Returns true if the tile was shot
 
 Public ReadOnly Property Row
 
-The row of the tile in the grid
-Value: the row index of the tile in the grid
-Returns the row index of the tile
+* The row of the tile in the grid
+* Value: the row index of the tile in the grid
+* Returns the row index of the tile
 
 Public ReadOnly Property Column
 
-The column of the tile in the grid
-Value: the column of the tile in the grid
-Returns the column of the tile in the grid
+* The column of the tile in the grid
+* Value: the column of the tile in the grid
+* Returns the column of the tile in the grid
 
 Public Property Ship
 
-Ship allows for a tile to check if there is ship and add a ship to a tile
+* Ship allows for a tile to check if there is ship and add a ship to a tile
 
 Public Sub New
 
-The tile constructor will know where it is on the grid, and if it’s a ship
-Row: the row on the grid
-Col: the column on the grid
-Ship: what ship it is
+* The tile constructor will know where it is on the grid, and if it’s a ship
+* Row: the row on the grid
+* Col: the column on the grid
+* Ship: what ship it is
 
 Public Sub ClearShip
 
-Clearship will remove the ship from the tile
+* Clearship will remove the ship from the tile
 
 Public ReadOnly Property View
 
-View is able to tell the grid what the tile is
+* View is able to tell the grid what the tile is
 
 Friend Sub Shoot
 
-Shoot allows a tile to be shot at, and if the tile has been hit before it will give an error
+* Shoot allows a tile to be shot at, and if the tile has been hit before it will give an error
 
 TileView.VB
 
-The values that are visable for a given tile.
+* The values that are visable for a given tile.
 
 Public Enum TileView
 
-Sea: the viewer can see sea (may be masking a ship if viewed via a sea adapter)
-Miss: The viewer knows that site was attacked but nothing was hit
-Ship: The viewer can see a ship at this site
-Hit: The viewer knows that the site was attacked and something was hit
+* Sea: the viewer can see sea (may be masking a ship if viewed via a sea adapter)
+* Miss: The viewer knows that site was attacked but nothing was hit
+* Ship: The viewer can see a ship at this site
+* Hit: The viewer knows that the site was attacked and something was hit
 
 
