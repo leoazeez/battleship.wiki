@@ -10,7 +10,7 @@ Public sub HandleDeploymentInput
     Involves selecting the ships, deploying the ships, changing the direction of the ships to add, randomising deployment, and then ending deployment
 
 Private Sub DoDeployClick   
-
+  
     The user has clicked somewhere on the screen, check if its is a deployment and the current ship if that is the case.
     If the click is in the grid it deploys to the selected with the indicated direction
 
