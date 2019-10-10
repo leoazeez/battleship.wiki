@@ -1,7 +1,7 @@
 DeploymentController.vb – DeplymentController controls the player actions during the deployment phase. Handling the inputs which involves selecting the ships, deploying ships, changing the current direction of the ships to be add, randomizing deployment, ending deployment and when the user has clicked the screen it should also check whether it is a deployment and deploy the current ship. If the slick is inside the grid then the ship should deploy to that location with the indicated direction. It draws the deployment screen with the field and the ships that the player can deploy and it locates the ship that the mouse is currently clicked in the selection panel.
 
 DiscoveryController.vb – The battle phase is handled by the DiscoveryController. It also handles the inputs during the discovery phase of the game for example escape opens the game menu, Clicking mouse attacks a location and drawing the game during the attack phase.
-
+   
 EndingGameController.vb – The EndingGameController is responsible for managing the interactions at the end of a game. It draws the end of the game screen, shows the winning or losing state and also handle the input during the end of the game.
 
 GameLogic.vb – It opens a new graphic window and loads all the resources and it creates a game loop till the player requests to close the window and it free all the resources and close audio to end the program.
