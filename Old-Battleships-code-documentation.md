@@ -168,6 +168,7 @@ Public Sub Load Resources
 
     The Resources Class stores all of the Games Media Resources, such as Images, Fonts, Sounds, Music.
 
+ 
 GameState.VB
 
     The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
