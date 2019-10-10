@@ -10,7 +10,7 @@ Public ReadOnly Property ShotAt
 
 * The target shot at
 * Value: The target shot at
-* Returns the target shot at
+* Returns the target shot at   
 
 Public ReadOnly Property Source
 
