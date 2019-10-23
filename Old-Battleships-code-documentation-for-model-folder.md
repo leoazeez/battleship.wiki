@@ -55,6 +55,7 @@ Private Sub SearchCoords
 
 Protected Overrides Sub ProcessShot
 
+
 * ProcessShot is able to process each shot that is made and call the right methods belonging to that shot. For example, if its a miss = do nothing, if it's a hit = process that hit location
 * Row: The row that was shot at
 * Col: The column that was shot at
