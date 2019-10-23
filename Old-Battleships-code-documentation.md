@@ -33,6 +33,7 @@ DiscoveryController.VB
 
 Private Sub DoAttack
 
+
     Attack the location that the mouse if over. Private Sub DrawDiscovery
     Draws the game during the attack phase.
 
