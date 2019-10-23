@@ -12,6 +12,7 @@ Public sub HandleDeploymentInput
 
 Private Sub DoDeployClick   
   
+
     The user has clicked somewhere on the screen, check if its is a deployment and the current ship if that is the case.
     If the click is in the grid it deploys to the selected with the indicated direction
 
