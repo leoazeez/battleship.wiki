@@ -6,6 +6,7 @@ Deployment controller.VB
 
 Public sub HandleDeploymentInput
 
+
     Handles user input for Deployment phase of the game.
     Involves selecting the ships, deploying the ships, changing the direction of the ships to add, randomising deployment, and then ending deployment
 
