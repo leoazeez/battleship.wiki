@@ -20,6 +20,7 @@ Private Sub DrawDeployment
 
     Draws the deployment screen showing the field and the ships that the player can deploy. (There's a few commented lines of code in this sub)
 
+
 Private Sub GetShipMouseIsOver
 
     Gets the ship that the mouse is currently over in the selection panel.
