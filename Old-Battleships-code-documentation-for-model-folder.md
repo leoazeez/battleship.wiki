@@ -49,6 +49,7 @@ Private Sub TargetCoords
 
 Private Sub SearchCoords
 
+
 * SearchCoords will randomly generate shots within the grid as long as its not hit that tile already
 * Row: the generated row
 * Col: the generated column
